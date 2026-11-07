@@ -1,6 +1,6 @@
 import type { Lang } from "@/i18n/context";
 import { collectionCopy } from "@/i18n/collection";
-import { collectionPaths, seedProducts } from "@/lib/seedCollection";
+import { collectionPaths, seedBundles, seedProducts, seedSubscriptions } from "@/lib/seedCollection";
 
 const origin = "https://www.natursense.rs";
 
@@ -32,10 +32,21 @@ export function collectionHead(lang: Lang) {
           item: { "@type": "Product", name: `${c.products[p.key].name} ${c.label}`, description: c.products[p.key].description,
             image: `${origin}/images/seeds/${p.key}.jpg`,
             brand: { "@type": "Brand", name: "Natursense" },
-            offers: { "@type": "Offer", price: p.price, priceCurrency: "RSD", url: `${url}#seed-products`, seller: { "@type": "Organization", name: "Natursense" } },
+            offers: { "@type": "Offer", price: p.price, priceCurrency: "RSD", availability: "https://schema.org/InStock",
+              url: `${url}#seed-products`, seller: { "@id": `${origin}/#business` } },
           },
         })),
       },
+      potentialAction: { "@type": "OrderAction", target: [
+        { "@type": "EntryPoint", urlTemplate: "tel:+381638405686" },
+        { "@type": "EntryPoint", urlTemplate: "https://instagram.com/natursense.rs" },
+      ] },
+      ...(seedBundles.length + seedSubscriptions.length > 0 ? { hasOfferCatalog: { "@type": "OfferCatalog", name: "Natursense",
+        itemListElement: [
+          ...seedBundles.map((b) => ({ "@type": "Offer", name: b.key, price: b.price, priceCurrency: "RSD", availability: "https://schema.org/InStock" })),
+          ...seedSubscriptions.map((s) => ({ "@type": "Offer", name: s.key, priceCurrency: "RSD", availability: "https://schema.org/InStock",
+            priceSpecification: { "@type": "UnitPriceSpecification", price: s.price, priceCurrency: "RSD", billingDuration: "P1M" } })),
+        ] } } : {}),
     }) }],
   };
 }

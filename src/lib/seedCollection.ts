@@ -14,4 +14,13 @@ export const seedProducts = [
   { key: "radish", image: radish, price: 349 },
 ] as const;
 
+// Not a webshop: every order is arranged by phone, Viber or Instagram.
+// Current stock = the products listed above.
+// SEO-only placeholders for future offers (bundles, e.g. 50+ package; monthly subscription).
+// Keep empty until the owner confirms contents and prices; nothing here renders visually.
+export type SeedBundle = { key: string; productKeys: string[]; price: number };
+export type SeedSubscription = { key: string; interval: "month"; price: number };
+export const seedBundles: SeedBundle[] = [];
+export const seedSubscriptions: SeedSubscription[] = [];
+
 export const collectionPaths = { hu: "/csiramagok", sr: "/seme-za-klijanje" } as const;
