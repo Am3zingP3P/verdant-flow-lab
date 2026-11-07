@@ -2,7 +2,7 @@ import type { Lang } from "@/i18n/context";
 import { collectionCopy } from "@/i18n/collection";
 import { collectionPaths, seedProducts } from "@/lib/seedCollection";
 
-const origin = "https://verdant-flow-lab.lovable.app";
+const origin = "https://www.natursense.rs";
 
 export function collectionHead(lang: Lang) {
   const c = collectionCopy[lang];
