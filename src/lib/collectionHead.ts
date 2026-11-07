@@ -30,6 +30,7 @@ export function collectionHead(lang: Lang) {
       mainEntity: { "@type": "ItemList", numberOfItems: seedProducts.length,
         itemListElement: seedProducts.map((p, index) => ({ "@type": "ListItem", position: index + 1,
           item: { "@type": "Product", name: `${c.products[p.key].name} ${c.label}`, description: c.products[p.key].description,
+            image: `${origin}/images/seeds/${p.key}.jpg`,
             brand: { "@type": "Brand", name: "Natursense" },
             offers: { "@type": "Offer", price: p.price, priceCurrency: "RSD", url: `${url}#seed-products`, seller: { "@type": "Organization", name: "Natursense" } },
           },

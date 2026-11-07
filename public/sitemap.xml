@@ -1,14 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://www.natursense.rs/</loc></url>
   <url>
     <loc>https://www.natursense.rs/csiramagok</loc>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/broccoli.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/alfalfa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/mung.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/fenugreek.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/radish.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="hu" href="https://www.natursense.rs/csiramagok"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://www.natursense.rs/seme-za-klijanje"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.natursense.rs/csiramagok"/>
   </url>
   <url>
     <loc>https://www.natursense.rs/seme-za-klijanje</loc>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/broccoli.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/alfalfa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/mung.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/fenugreek.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.natursense.rs/images/seeds/radish.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="hu" href="https://www.natursense.rs/csiramagok"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://www.natursense.rs/seme-za-klijanje"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.natursense.rs/csiramagok"/>
