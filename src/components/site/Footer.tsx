@@ -172,6 +172,25 @@ export function Footer() {
           {t("legal.footerLink")}
         </Link>
         <span aria-hidden className="hidden h-3 w-px bg-[color:var(--moss)]/15 sm:block" />
+        {/* Both language versions of the seed page as plain crawlable links,
+            independent of the client-side language state. */}
+        <Link
+          to="/csiramagok"
+          lang="hu"
+          hrefLang="hu"
+          className="normal-case tracking-[0.08em] transition-colors hover:text-[color:var(--sprout)]"
+        >
+          Csíramagok
+        </Link>
+        <Link
+          to="/seme-za-klijanje"
+          lang="sr-Latn"
+          hrefLang="sr-Latn"
+          className="normal-case tracking-[0.08em] transition-colors hover:text-[color:var(--sprout)]"
+        >
+          Seme za klijanje
+        </Link>
+        <span aria-hidden className="hidden h-3 w-px bg-[color:var(--moss)]/15 sm:block" />
         <button
           onClick={openConsentSettings}
           className="uppercase tracking-[0.22em] transition-colors hover:text-[color:var(--sprout)]"

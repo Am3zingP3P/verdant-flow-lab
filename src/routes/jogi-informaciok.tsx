@@ -7,6 +7,8 @@ export const Route = createFileRoute("/jogi-informaciok")({
   head: () => ({
     meta: [
       { title: "Impresszum és jogi információk — Natursense" },
+      // Keep the legal page out of search results; links on it are still followed.
+      { name: "robots", content: "noindex, follow" },
       {
         name: "description",
         content:
